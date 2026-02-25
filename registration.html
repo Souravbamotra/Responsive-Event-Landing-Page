@@ -1,1 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | TechNova 2026</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#020617] min-h-screen flex items-center justify-center p-6">
 
+    <div class="fixed top-0 left-0 w-full h-full overflow-hidden -z-10">
+        <div class="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-cyan-500/20 rounded-full blur-[120px]"></div>
+        <div class="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-blue-600/20 rounded-full blur-[120px]"></div>
+    </div>
+
+    <div class="max-w-2xl w-full bg-slate-900/50 border border-slate-800 p-8 md:p-12 rounded-3xl backdrop-blur-xl shadow-2xl">
+        <div class="mb-10 text-center">
+            <a href="index.html" class="text-cyan-400 text-sm font-bold uppercase tracking-widest hover:text-white transition">← Back to Home</a>
+            <h2 class="text-4xl font-black text-white mt-6">EVENT REGISTRATION</h2>
+            <p class="text-slate-400 mt-2">Secure your spot for the biggest tech fest at Silver Oak.</p>
+        </div>
+
+        <form action="#" class="space-y-6">
+            <div class="grid md:grid-cols-2 gap-6">
+                <div>
+                    <label class="block text-xs font-bold text-slate-500 uppercase mb-2">Full Name</label>
+                    <input type="text" placeholder="Enter name" class="w-full bg-slate-950 border border-slate-800 text-white rounded-xl p-4 focus:border-cyan-500 outline-none transition">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-slate-500 uppercase mb-2">Enrollment No.</label>
+                    <input type="text" placeholder="240xxxxxxxxx" class="w-full bg-slate-950 border border-slate-800 text-white rounded-xl p-4 focus:border-cyan-500 outline-none transition">
+                </div>
+            </div>
+
+            <div>
+                <label class="block text-xs font-bold text-slate-500 uppercase mb-2">Department</label>
+                <select class="w-full bg-slate-950 border border-slate-800 text-white rounded-xl p-4 focus:border-cyan-500 outline-none transition appearance-none">
+                    <option>Computer Engineering</option>
+                    <option>Information Technology</option>
+                    <option>Civil Engineering</option>
+                    <option>Mechanical Engineering</option>
+                </select>
+            </div>
+
+            <div>
+                <label class="block text-xs font-bold text-slate-500 uppercase mb-2">Select Event</label>
+                <div class="grid grid-cols-2 gap-4">
+                    <label class="flex items-center p-4 bg-slate-950 border border-slate-800 rounded-xl cursor-pointer hover:border-cyan-500">
+                        <input type="checkbox" class="accent-cyan-500 mr-3"> Code-A-Thon
+                    </label>
+                    <label class="flex items-center p-4 bg-slate-950 border border-slate-800 rounded-xl cursor-pointer hover:border-cyan-500">
+                        <input type="checkbox" class="accent-cyan-500 mr-3"> Robo-War
+                    </label>
+                </div>
+            </div>
+
+            <button type="submit" class="w-full bg-cyan-500 text-slate-900 font-black py-5 rounded-xl hover:bg-white hover:scale-[1.02] transition-all shadow-lg shadow-cyan-500/20">
+                CONFIRM REGISTRATION
+            </button>
+        </form>
+    </div>
+
+</body>
+</html>
